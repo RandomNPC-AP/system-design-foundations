@@ -67,7 +67,7 @@ Toy setup: show 7, guard = conditional update, holds 10 minutes. Ana and Ben bot
 | # | label | detail |
 |---|---|---|
 | 1 | Both look | Ana's app reads seat 12 at **+0 ms**, Ben's at **+3 ms**: `holder` is `NULL` for both, so both seat maps show it free. Neither read reserves anything. |
-| 2 | Ana claims it | At **+10 ms**: `UPDATE seats SET holder = 'ana', hold_until = '10:10' WHERE show_id = 7 AND seat_id = 12 AND holder IS NULL` → **1 row** changed. Ana sees "Seat 12 held for 10:00 minutes". |
+| 2 | Ana claims it | At **+10 ms**: `UPDATE seats SET holder = 'ana', hold_until = '10:10' WHERE show_id = 7 AND seat_id = 12 AND holder IS NULL` → **1 row** changed. Ana sees "Seat 12 held for you until 10:10". |
 | 3 | Ben loses cleanly | At **+12 ms** the same statement for Ben finds `holder = 'ana'`, so the `WHERE` matches nothing → **0 rows**. Ben sees "Seat 12 was just taken" and picks seat 13 (**1** row). |
 | 4 | Ana double-taps Pay | Two Pay requests arrive **80 ms** apart, both carrying idempotency key `chk-7f3`. The first confirms the booking; the second finds `chk-7f3` already recorded and returns the same booking: **1** ticket, not 2. |
 | 5 | Ben walks away | Ben closes the app without paying. At **10:10** his hold on seat 13 passes `hold_until`, so the next buyer's `… AND (holder IS NULL OR hold_until < now())` claims it. Seat 12 is Ana's; seat 13 was off sale for exactly **10** minutes. |
