@@ -27,3 +27,6 @@ dist-ssr
 .env
 .env.*
 .claude/settings.local.json
+
+# Cloudflare Wrangler
+.wrangler/
