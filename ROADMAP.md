@@ -19,12 +19,12 @@ Keep `src/data/roadmap.ts` in sync with this table by hand.
 | [x] Built | F08 | `f08-estimation-and-latency` | Latency Numbers, Throughput, Storage Math & p50 vs. p99 | 0 | M23 (`mastery-23-overload-control`) |
 | [x] Built | F09 | `f09-replication-101` | Replication 101 | 1 | B1/B2 (`ddia-05-replication`, `ddia-06-replication`) |
 | [x] Built | F10 | `f10-sharding-101` | Sharding 101 | 1 | M01 (`mastery-01-partitioning`) |
-| [ ] | F11 | `f11-kv-store-101` | Key-Value Store 101 | 1 | M02 (`mastery-02-distributed-kv-store`) |
-| [ ] | F12 | `f12-caching-101` | Caching 101 | 1 | M03 (`mastery-03-caching`) |
-| [ ] | F13 | `f13-news-feed-101` | News Feed 101 | 1 | M04 (`mastery-04-news-feed`) |
-| [ ] | F14 | `f14-queues-and-kafka-101` | Queues & Kafka 101 | 1 | M05 (`mastery-05-logs-and-queues`) |
-| [ ] | F15 | `f15-notifications-101` | Notifications 101 | 1 | M06 (`mastery-06-notification-system`) |
-| [ ] | F16 | `f16-time-and-ids-101` | Time & IDs 101 | 1 | M07 (`mastery-07-clocks-and-ids`) |
+| [x] Built | F11 | `f11-kv-store-101` | Key-Value Store 101 | 1 | M02 (`mastery-02-distributed-kv-store`) |
+| [x] Built | F12 | `f12-caching-101` | Caching 101 | 1 | M03 (`mastery-03-caching`) |
+| [x] Built | F13 | `f13-news-feed-101` | News Feed 101 | 1 | M04 (`mastery-04-news-feed`) |
+| [x] Built | F14 | `f14-queues-and-kafka-101` | Queues & Kafka 101 | 1 | M05 (`mastery-05-logs-and-queues`) |
+| [x] Built | F15 | `f15-notifications-101` | Notifications 101 | 1 | M06 (`mastery-06-notification-system`) |
+| [x] Built | F16 | `f16-time-and-ids-101` | Time & IDs 101 | 1 | M07 (`mastery-07-clocks-and-ids`) |
 | [ ] | F17 | `f17-chat-system-101` | Chat System 101 | 1 | M08 (`mastery-08-chat-system`) |
 | [ ] | F18 | `f18-transactions-acid-101` | Transactions & ACID 101 | 1 | M09 (`mastery-09-isolation-levels`) |
 | [ ] | F19 | `f19-booking-system-101` | Booking System 101 | 1 | M10 (`mastery-10-reservation-system`) |
