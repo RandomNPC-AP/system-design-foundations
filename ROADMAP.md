@@ -31,11 +31,11 @@ Keep `src/data/roadmap.ts` in sync with this table by hand.
 | [x] Built | F20 | `f20-object-storage-cdn-101` | Object Storage & CDN 101 | 1 | M11 (`mastery-11-object-storage-cdn`) |
 | [x] Built | F21 | `f21-video-streaming-101` | Video Streaming 101 | 1 | M12 (`mastery-12-video-streaming`) |
 | [x] Built | F22 | `f22-storage-engines-101` | Storage Engines 101 | 2 | M13 (`mastery-13-storage-engines`) |
-| [ ] | F23 | `f23-metrics-tsdb-101` | Metrics & Time-Series Stores 101 | 2 | M14 (`mastery-14-metrics-tsdb`) |
-| [ ] | F24 | `f24-consensus-raft-101` | Consensus & Raft 101 | 2 | M15 (`mastery-15-consensus`) |
-| [ ] | F25 | `f25-job-scheduler-101` | Job Scheduler 101 | 2 | M16 (`mastery-16-job-scheduler`) |
-| [ ] | F26 | `f26-distributed-txns-101` | Distributed Transactions 101 | 2 | M17 (`mastery-17-distributed-transactions`) |
-| [ ] | F27 | `f27-payments-ledger-101` | Payments & Ledger 101 | 2 | M18 (`mastery-18-payments-ledger`) |
+| [x] Built | F23 | `f23-metrics-tsdb-101` | Metrics & Time-Series Stores 101 | 2 | M14 (`mastery-14-metrics-tsdb`) |
+| [x] Built | F24 | `f24-consensus-raft-101` | Consensus & Raft 101 | 2 | M15 (`mastery-15-consensus`) |
+| [x] Built | F25 | `f25-job-scheduler-101` | Job Scheduler 101 | 2 | M16 (`mastery-16-job-scheduler`) |
+| [x] Built | F26 | `f26-distributed-txns-101` | Distributed Transactions 101 | 2 | M17 (`mastery-17-distributed-transactions`) |
+| [x] Built | F27 | `f27-payments-ledger-101` | Payments & Ledger 101 | 2 | M18 (`mastery-18-payments-ledger`) |
 | [ ] | F28 | `f28-stream-processing-101` | Stream Processing 101 | 2 | M19 (`mastery-19-stream-processing`) |
 | [ ] | F29 | `f29-realtime-analytics-101` | Real-Time Analytics 101 | 2 | M20 (`mastery-20-ad-click-aggregation`) |
 | [ ] | F30 | `f30-olap-warehouses-101` | OLAP & Warehouses 101 | 2 | M21 (`mastery-21-columnar-olap`) |

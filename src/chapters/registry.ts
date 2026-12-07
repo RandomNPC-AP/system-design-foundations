@@ -181,6 +181,46 @@ export const chapters: ChapterMeta[] = [
     summary: 'Look under the database: why changing 40 bytes can write 4 KB, how a B-tree updates pages in place, and how an LSM tree turns writes into cheap appends and pays later.',
     load: () => import('./phase2/f22-storage-engines-101'),
   },
+  {
+    id: 'f23-metrics-tsdb-101',
+    moduleId: 'F23',
+    phase: 2,
+    title: 'Metrics & Time-Series Stores 101',
+    summary: 'Follow one number into a time-series store: counters, gauges and histograms, why every label value multiplies your series, and how compression and rollups make a year of history cheap.',
+    load: () => import('./phase2/f23-metrics-tsdb-101'),
+  },
+  {
+    id: 'f24-consensus-raft-101',
+    moduleId: 'F24',
+    phase: 2,
+    title: 'Consensus & Raft 101',
+    summary: 'Let 3 or 5 machines decide by majority vote with one leader per numbered term, so a cut-off minority stops instead of disagreeing, and work out commit and election times.',
+    load: () => import('./phase2/f24-consensus-raft-101'),
+  },
+  {
+    id: 'f25-job-scheduler-101',
+    moduleId: 'F25',
+    phase: 2,
+    title: 'Job Scheduler 101',
+    summary: 'Run work at a set time: keep schedules as rows in a job table, let workers poll and claim them with a lease, make jobs safe to run twice, and size the midnight rush.',
+    load: () => import('./phase2/f25-job-scheduler-101'),
+  },
+  {
+    id: 'f26-distributed-txns-101',
+    moduleId: 'F26',
+    phase: 2,
+    title: 'Distributed Transactions 101',
+    summary: 'See why one checkout across three services cannot use one transaction, and how two-phase commit, sagas and an outbox each handle a crash in between.',
+    load: () => import('./phase2/f26-distributed-txns-101'),
+  },
+  {
+    id: 'f27-payments-ledger-101',
+    moduleId: 'F27',
+    phase: 2,
+    title: 'Payments & Ledger 101',
+    summary: 'Keep money as whole cents, write every movement twice so the books sum to zero, make Pay safe to press twice, handle repeated webhooks, and reconcile with the provider daily.',
+    load: () => import('./phase2/f27-payments-ledger-101'),
+  },
 ];
 
 export function findChapter(id: string | undefined): ChapterMeta | undefined {
