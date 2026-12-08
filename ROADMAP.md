@@ -36,9 +36,9 @@ Keep `src/data/roadmap.ts` in sync with this table by hand.
 | [x] Built | F25 | `f25-job-scheduler-101` | Job Scheduler 101 | 2 | M16 (`mastery-16-job-scheduler`) |
 | [x] Built | F26 | `f26-distributed-txns-101` | Distributed Transactions 101 | 2 | M17 (`mastery-17-distributed-transactions`) |
 | [x] Built | F27 | `f27-payments-ledger-101` | Payments & Ledger 101 | 2 | M18 (`mastery-18-payments-ledger`) |
-| [ ] | F28 | `f28-stream-processing-101` | Stream Processing 101 | 2 | M19 (`mastery-19-stream-processing`) |
-| [ ] | F29 | `f29-realtime-analytics-101` | Real-Time Analytics 101 | 2 | M20 (`mastery-20-ad-click-aggregation`) |
-| [ ] | F30 | `f30-olap-warehouses-101` | OLAP & Warehouses 101 | 2 | M21 (`mastery-21-columnar-olap`) |
-| [ ] | F31 | `f31-analytics-pipeline-101` | Analytics Pipeline 101 | 2 | M22 (`mastery-22-multitenant-analytics`) |
-| [ ] | F32 | `f32-observability-overload-101` | Observability & Overload 101 | 2 | M23 (`mastery-23-overload-control`) |
-| [ ] | F33 | `f33-api-gateway-ratelimit-101` | API Gateway & Rate Limiting 101 | 2 | M24 (`mastery-24-api-gateway-rate-limiter`) |
+| [x] Built | F28 | `f28-stream-processing-101` | Stream Processing 101 | 2 | M19 (`mastery-19-stream-processing`) |
+| [x] Built | F29 | `f29-realtime-analytics-101` | Real-Time Analytics 101 | 2 | M20 (`mastery-20-ad-click-aggregation`) |
+| [x] Built | F30 | `f30-olap-warehouses-101` | OLAP & Warehouses 101 | 2 | M21 (`mastery-21-columnar-olap`) |
+| [x] Built | F31 | `f31-analytics-pipeline-101` | Analytics Pipeline 101 | 2 | M22 (`mastery-22-multitenant-analytics`) |
+| [x] Built | F32 | `f32-observability-overload-101` | Observability & Overload 101 | 2 | M23 (`mastery-23-overload-control`) |
+| [x] Built | F33 | `f33-api-gateway-ratelimit-101` | API Gateway & Rate Limiting 101 | 2 | M24 (`mastery-24-api-gateway-rate-limiter`) |
